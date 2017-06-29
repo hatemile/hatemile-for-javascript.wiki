@@ -10,7 +10,7 @@ Associate all data cells with header cells of table.
 
 **Parameters:**
 
-|  Name   | Type                              | Description |
+| Name    | Type                              | Description |
 |---------|-----------------------------------|-------------|
 | `table` | hatemile.util.html.HTMLDOMElement | The table.  |
 
