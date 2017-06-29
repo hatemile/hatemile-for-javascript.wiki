@@ -1,12 +1,10 @@
-# Interface: AccessibleAssociation
-
-## hatemile.AccessibleAssociation
+# hatemile.AccessibleAssociation
 
 The AccessibleAssociation interface improve accessibility, associating elements.
 
-### Methods
+## Methods
 
-#### associateDataCellsWithHeaderCells(table)
+### associateDataCellsWithHeaderCells(table)
 
 Associate all data cells with header cells of table.
 
@@ -16,11 +14,11 @@ Associate all data cells with header cells of table.
 |---------|-----------------------------------|-------------|
 | `table` | hatemile.util.html.HTMLDOMElement | The table.  |
 
-#### associateAllDataCellsWithHeaderCells()
+### associateAllDataCellsWithHeaderCells()
 
 Associate all data cells with header cells of all tables of page.
 
-#### associateLabelWithField(label)
+### associateLabelWithField(label)
 
 Associate label with field.
 
@@ -30,6 +28,6 @@ Associate label with field.
 |---------|-----------------------------------|-------------|
 | `label` | hatemile.util.html.HTMLDOMElement | The label.  |
 
-#### associateAllLabelsWithFields()
+### associateAllLabelsWithFields()
 
 Associate all labels of page with fields.
