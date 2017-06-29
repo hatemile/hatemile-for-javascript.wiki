@@ -1,4 +1,3 @@
-* Docs
-  * Interfaces
-    * [[AccessibleAssociation|Interface:-AccessibleAssociation]]
-    * [[AccessibleCSS|Interface:-AccessibleCSS]]
+* Interfaces
+  * [[AccessibleAssociation|Interface:-AccessibleAssociation]]
+  * [[AccessibleCSS|Interface:-AccessibleCSS]]
