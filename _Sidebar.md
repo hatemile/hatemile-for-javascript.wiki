@@ -1,4 +1,4 @@
 * Docs
   * Interfaces
-    * [[hatemile.AccessibleAssociation|Interface:-AccessibleAssociation]]
-    * [[hatemile.AccessibleCSS|Interface:-AccessibleCSS]]
+    * [[AccessibleAssociation|Interface:-AccessibleAssociation]]
+    * [[AccessibleCSS|Interface:-AccessibleCSS]]
