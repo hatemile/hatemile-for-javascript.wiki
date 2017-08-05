@@ -17,8 +17,18 @@ The most of screen readers not display by default the [`title` attribute](https:
 > A few weeks ago I spent some time using screenreaders like a blind person would. I used the most popular commercial screenreader JAWS and the most popular free alternative NVDA. It was an incredibly enlightening experience and I learned a lot ([here’s a list of what I learned](https://silktide.com/things-i-learned-by-pretending-to-be-blind-for-a-week/)). One of the main things I noticed is that the title attribute isn’t read aloud, AT ALL.  
 Retrieved from [Silktide](https://silktide.com/i-thought-title-text-improved-accessibility-i-was-wrong/)
 
-The library add the title of element and hide it.
+The library add a [`span`](https://www.w3.org/wiki/HTML/Elements/span) with the content of `title` attribute of element and hide it.
 
 ### Display the cell header of data cell
 
-This resource makes table headers spoken before every cell, when the cell has `headers` attribute.
+The library makes table headers be spoken before every cell, adding a `span` with the content of cell header in data cell when it has `headers` attribute.
+
+### Display the language of page
+
+### Display the attributes of link
+
+### Display the role of element
+
+### Display the state of element
+
+### Display the drag-and-drop attributes of element
