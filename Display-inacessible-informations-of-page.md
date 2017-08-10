@@ -8,7 +8,7 @@ The intent of this resource is force the screen reader display informations of p
 
 The most of browsers has support for keyboard shortcuts, using the [`acesskey` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Global_attributes/accesskey), but the most of browser that has support for keyboard shortcuts not display by default the keyboard shorcuts for user.
 
-The library create a list of keyboard shortcuts of page with the required modifier key of browser and the description of element, the location of this list can be defined by developer or if not defined will be the final of page. The final of page has chosen to not display the list of keyboarch shortcut to user for every resquest, because this can disrupt user navigation.
+The library create a list of keyboard shortcuts of page with the required modifier key of browser and the description of element, the location of this list can be defined by developer or if not defined will be the final of page. The final of page has chosen to not display the list of keyboarch shortcut to user for every resquest, because this can disrupt user navigation. To define the location of the list with keyboard shortcuts of page create a element with the [`id` attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id) with `container-shortcuts` value.
 
 ### Display the `title` attribute of element
 
@@ -24,6 +24,8 @@ The library add a [`span`](https://www.w3.org/wiki/HTML/Elements/span) with the 
 The library makes table headers be spoken before every cell, adding a `span` with the content of cell header in data cell when it has `headers` attribute.
 
 ### Display the language of page
+
+The library add a `span`, with the name of language, after and before the element, but it can't force the screen reader to change the speech language.
 
 ### Display the attributes of link
 
