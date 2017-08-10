@@ -21,11 +21,19 @@ The library add a [`span`](https://www.w3.org/wiki/HTML/Elements/span) with the 
 
 ### Display the cell header of data cell
 
-The library makes table headers be spoken before every cell, adding a `span` with the content of cell header in data cell when it has `headers` attribute.
+The library makes table headers be spoken before every cell, adding a `span` with the content of cell header in data cell when it has [`headers` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/th#attr-headers).
 
 ### Display the language of page
 
-The library add a `span`, with the name of language, after and before the element, but it can't force the screen reader to change the speech language.
+> Identifying the language of the document is important for a number of reasons:
+> * It allows braille translation software to substitute control codes for accented characters, and insert control codes necessary to prevent erroneous creation of Grade 2 braille contractions.
+> * Speech synthesizers that support multiple languages will be able to orient and adapt to the pronunciation and syntax that are specific to the language of the page, speaking the text in the appropriate accent with proper pronunciation.
+> * Marking the language can benefit future developments in technology, for example users who are unable to translate between languages themselves will be able to use machines to translate unfamiliar languages.
+> * Marking the language can also assist user agents in providing definitions using a dictionary.
+>
+> Retrieved from [Techniques for WCAG 2.0](https://www.w3.org/TR/WCAG20-TECHS/H57.html)
+
+The most of screen readers not change the speech language and the library can't force the screen reader to change the speech language, but it add a `span` with the name of language, after and before the element, when the element has the [`lang` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Global_attributes/lang), to help the user to identify the language and the user translate the content.
 
 ### Display the attributes of link
 
