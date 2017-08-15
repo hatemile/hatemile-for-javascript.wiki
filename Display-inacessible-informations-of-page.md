@@ -17,11 +17,16 @@ The most of screen readers not display by default the [`title` attribute](https:
 > A few weeks ago I spent some time using screenreaders like a blind person would. I used the most popular commercial screenreader JAWS and the most popular free alternative NVDA. It was an incredibly enlightening experience and I learned a lot ([here’s a list of what I learned](https://silktide.com/things-i-learned-by-pretending-to-be-blind-for-a-week/)). One of the main things I noticed is that the title attribute isn’t read aloud, AT ALL.  
 Retrieved from [Silktide](https://silktide.com/i-thought-title-text-improved-accessibility-i-was-wrong/)
 
-The library insert a [`span`](https://www.w3.org/wiki/HTML/Elements/span) with the content of `title` attribute of element and hide it.
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-title-` | Yes | The content of `title` attribute. |
+
 
 ### Display the cell header of data cell
 
-The library makes table headers be spoken before every cell, inserting a `span` with the content of cell header in data cell when it has [`headers` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/th#attr-headers).
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-headers-` | Yes | The content of elements with it `id` attribute in [`headers` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/th#attr-headers). |
 
 ### Display the language of page
 
@@ -33,16 +38,40 @@ The library makes table headers be spoken before every cell, inserting a `span` 
 >
 > Retrieved from [Techniques for WCAG 2.0](https://www.w3.org/TR/WCAG20-TECHS/H57.html)
 
-The most of screen readers not change the speech language and the library can't force the screen reader to change the speech language, but it insert a `span` with the name of language, after and before the element, when the element has the [`lang` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Global_attributes/lang), to help the user to identify the language and the user translate the content.
+The most of screen readers not change the speech language and the library can't force the screen reader to change the speech language, but the library try help the user to identify the language and to translate it.
+
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-language-` | Yes | The content is the value of attribute that begin with `language-` and end with the value of [`lang` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Global_attributes/lang). |
 
 ### Display the attributes of link
 
->The objective of this technique is to provide a warning before automatically opening a new window or tab. Opening new windows automatically when a link is activated can be disorienting for people who have difficulty perceiving visual content, and for some people with cognitive disabilities, if they are not warned in advance. Providing a warning allows the user to decide it they want to leave the current window, and the warning will help them find their way back, if they do decide they would like to go to the new window. It will help them understand that the "back" button will not work and that they have to return to the last window they had open, in order to find their previous location.  
+#### Display when the link open a new window or tab
+
+> The objective of this technique is to provide a warning before automatically opening a new window or tab. Opening new windows automatically when a link is activated can be disorienting for people who have difficulty perceiving visual content, and for some people with cognitive disabilities, if they are not warned in advance. Providing a warning allows the user to decide it they want to leave the current window, and the warning will help them find their way back, if they do decide they would like to go to the new window. It will help them understand that the "back" button will not work and that they have to return to the last window they had open, in order to find their previous location.  
 Retrieved from [G201: Giving users advanced warning when opening a new window - Techniques for WCAG 2.0](https://www.w3.org/TR/WCAG20-TECHS/G201.html)
 
-The library insert a `span` that warning about opening in a new window, the warning texts in configuration is `attribute-target-blank-before` to insert the text before element and `attribute-target-blank-after` to insert the text after element.
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-target-` | No | The content is the value of configuration attribute. |
+
+#### Display when the link is to download a file
+
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-download-` | No | The content is the value of configuration attribute. |
+
+#### Display the URL of link
+
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-href-` | Yes | The content is the value of [`href` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/a#attr-href). |
 
 ### Display the role of element
+
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-role-` | Yes | The content is the value of attribute that begin with `role-` and end with the value of [`role` attribute](https://www.w3.org/wiki/PF/XTech/HTML5/RoleAttribute). |
 
 ### Display the state of element
 
