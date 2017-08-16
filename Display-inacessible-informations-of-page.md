@@ -12,7 +12,7 @@ The library create a list of keyboard shortcuts of page with the required modifi
 
 ### Display the `title` attribute of element
 
-The most of screen readers not display by default the [`title` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Global_attributes/title) for element.
+The most of screen readers not display by default the content of [`title` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Global_attributes/title) of element, then the library force it to display.
 
 > A few weeks ago I spent some time using screenreaders like a blind person would. I used the most popular commercial screenreader JAWS and the most popular free alternative NVDA. It was an incredibly enlightening experience and I learned a lot ([here’s a list of what I learned](https://silktide.com/things-i-learned-by-pretending-to-be-blind-for-a-week/)). One of the main things I noticed is that the title attribute isn’t read aloud, AT ALL.  
 Retrieved from [Silktide](https://silktide.com/i-thought-title-text-improved-accessibility-i-was-wrong/)
@@ -21,22 +21,15 @@ Retrieved from [Silktide](https://silktide.com/i-thought-title-text-improved-acc
 |-----------------------|----------------------------|-------------|
 | `attribute-title-` | Yes | The content of `title` attribute. |
 
-
 ### Display the cell header of data cell
+
+The library force the screen reader display for every data cell the content of the cell header.
 
 | Attributes begin with | Has prefixes and suffixes? | The content |
 |-----------------------|----------------------------|-------------|
 | `attribute-headers-` | Yes | The content of elements with it `id` attribute in [`headers` attribute](https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/th#attr-headers). |
 
 ### Display the language of page
-
-> Identifying the language of the document is important for a number of reasons:
-> * It allows braille translation software to substitute control codes for accented characters, and insert control codes necessary to prevent erroneous creation of Grade 2 braille contractions.
-> * Speech synthesizers that support multiple languages will be able to orient and adapt to the pronunciation and syntax that are specific to the language of the page, speaking the text in the appropriate accent with proper pronunciation.
-> * Marking the language can benefit future developments in technology, for example users who are unable to translate between languages themselves will be able to use machines to translate unfamiliar languages.
-> * Marking the language can also assist user agents in providing definitions using a dictionary.
->
-> Retrieved from [Techniques for WCAG 2.0](https://www.w3.org/TR/WCAG20-TECHS/H57.html)
 
 The most of screen readers not change the speech language and the library can't force the screen reader to change the speech language, but the library try help the user to identify the language and to translate it.
 
@@ -48,6 +41,8 @@ The most of screen readers not change the speech language and the library can't 
 
 #### Display when the link open a new window or tab
 
+The most of screen readers not warn the user when a link open a new window or tab, then the library force it to display.
+
 > The objective of this technique is to provide a warning before automatically opening a new window or tab. Opening new windows automatically when a link is activated can be disorienting for people who have difficulty perceiving visual content, and for some people with cognitive disabilities, if they are not warned in advance. Providing a warning allows the user to decide it they want to leave the current window, and the warning will help them find their way back, if they do decide they would like to go to the new window. It will help them understand that the "back" button will not work and that they have to return to the last window they had open, in order to find their previous location.  
 Retrieved from [G201: Giving users advanced warning when opening a new window - Techniques for WCAG 2.0](https://www.w3.org/TR/WCAG20-TECHS/G201.html)
 
@@ -57,11 +52,15 @@ Retrieved from [G201: Giving users advanced warning when opening a new window - 
 
 #### Display when the link is to download a file
 
+The library force the screen reader display when a link is to download a file.
+
 | Attributes begin with | Has prefixes and suffixes? | The content |
 |-----------------------|----------------------------|-------------|
 | `attribute-download-` | No | The content is the value of configuration attribute. |
 
 #### Display the URL of link
+
+The library force the screen reader display the URL address of the link.
 
 | Attributes begin with | Has prefixes and suffixes? | The content |
 |-----------------------|----------------------------|-------------|
@@ -69,10 +68,42 @@ Retrieved from [G201: Giving users advanced warning when opening a new window - 
 
 ### Display the role of element
 
+The library force the screen reader display the role of element to user.
+
 | Attributes begin with | Has prefixes and suffixes? | The content |
 |-----------------------|----------------------------|-------------|
 | `attribute-role-` | Yes | The content is the value of attribute that begin with `role-` and end with the value of [`role` attribute](https://www.w3.org/wiki/PF/XTech/HTML5/RoleAttribute). |
 
 ### Display the state of element
 
+The library force the screen reader display the [WAI-ARIA state](https://www.w3.org/TR/wai-aria/states_and_properties) of element.
+
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `aria-autocomplete-` | No | The content is the value of configuration attribute with the value of `aria-autocomplete` attribute. |
+| `aria-busy-true-` | No | The content is the value of configuration attribute. |
+| `aria-checked-` | No | The content is the value of configuration attribute with the value of `aria-checked` attribute. |
+| `aria-dropeffect-` | No | The content is the value of configuration attribute with the value of `aria-dropeffect` attribute. |
+| `aria-expanded-` | No | The content is the value of configuration attribute with the value of `aria-expanded` attribute. |
+| `aria-grabbed-` | No | The content is the value of configuration attribute with the value of `aria-grabbed` attribute. |
+| `aria-haspopup-true-` | No | The content is the value of configuration attribute. |
+| `aria-invalid-true-` | No | The content is the value of configuration attribute. |
+| `aria-level-` | Yes | The content of `aria-level` attribute. |
+| `aria-orientation-` | No | The content is the value of configuration attribute with the value of `aria-orientation` attribute. |
+| `aria-pressed-` | No | The content is the value of configuration attribute with the value of `aria-pressed` attribute. |
+| `aria-selected-` | No | The content is the value of configuration attribute with the value of `aria-selected` attribute. |
+| `aria-sort-` | No | The content is the value of configuration attribute with the value of `aria-sort` attribute. |
+| `aria-required-true` | No | The content is the value of configuration attribute. |
+| `aria-value-minimum-` | Yes | The content of `aria-valuemin` attribute. |
+| `aria-value-maximum-` | Yes | The content of `aria-valuemax` attribute. |
+
 ### Display the drag-and-drop attributes of element
+
+The library force the screen reader display the drag-and-drop attributes of element.
+
+| Attributes begin with | Has prefixes and suffixes? | The content |
+|-----------------------|----------------------------|-------------|
+| `attribute-draggable-` | No | The content is the value of configuration attribute. |
+| `attribute-dropzone-` | No | The content is the value of configuration attribute with the value of `dropzone` attribute. |
+| `aria-dropeffect-` | No | The content is the value of configuration attribute with the value of `aria-dropeffect` attribute. |
+| `aria-grabbed-` | No | The content is the value of configuration attribute with the value of `aria-grabbed` attribute. |
